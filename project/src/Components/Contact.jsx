@@ -24,7 +24,7 @@ const Contact = () => {
           <label htmlFor="message" className="contact-label">Message</label>
           <textarea id="message" name="message" className="contact-textarea"></textarea>
 
-          <button type="submit" className="contact-submit">Send Message to Husen</button>
+          <button type="submit" className="contact-submit">Text me</button>
         </form>
 
         {/* Social Media Links */}
